@@ -1,0 +1,5 @@
+{
+  "name": "GitLab MR Reviewer",
+  "description": "An AI-powered tool that reviews GitLab Merge Requests using Google Gemini to provide summaries and code quality feedback.",
+  "requestFramePermissions": []
+}
