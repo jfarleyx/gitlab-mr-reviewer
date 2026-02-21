@@ -34,4 +34,20 @@
  *    ```bash
  *    npm run build
  *    ```
+ * 
+ * ## Docker Deployment
+ * You can also build and run the application using Docker:
+ * 
+ * 1. **Build the Docker Image**:
+ *    ```bash
+ *    docker build -t gitlab-mr-reviewer .
+ *    ```
+ * 2. **Run the Container**:
+ *    ```bash
+ *    docker run -p 3000:3000 \
+ *      -e GEMINI_API_KEY="your_gemini_api_key" \
+ *      -e GITLAB_TOKEN="your_gitlab_token" \
+ *      -e GITLAB_BASE_URL="https://gitlab.com" \
+ *      gitlab-mr-reviewer
+ *    ```
  */
